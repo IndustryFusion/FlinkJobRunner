@@ -11,7 +11,7 @@ import re
 from pathlib import Path
 from typing import Dict, Optional
 from flask import Flask, request, jsonify, Response, abort
-from urllib.parse import urlsplit
+from urllib.parse import urljoin, urlsplit
 import requests
 from alerts_shacl import bp as alerts_shacl_bp
 
@@ -170,14 +170,28 @@ def check_download_url(url: str) -> Optional[str]:
     return None
 
 
+MAX_REDIRECTS = 5
+
+
 def download_to_file(url: str, dest: Path, timeout=120):
-    # Assumes pre-signed URLs or public HTTP(S); create_job has already checked the URL
-    with requests.get(url, stream=True, timeout=timeout) as r:
-        r.raise_for_status()
-        with open(dest, "wb") as f:
-            for chunk in r.iter_content(chunk_size=1024 * 256):
-                if chunk:
-                    f.write(chunk)
+    """Download url to dest. Redirects are followed by hand, and every hop must
+    pass check_download_url: requests would otherwise follow a redirect from an
+    allowed host to any other address."""
+    for _ in range(MAX_REDIRECTS + 1):
+        problem = check_download_url(url)
+        if problem:
+            raise ValueError(f"download refused for {redact_url(url)}: {problem}")
+        with requests.get(url, stream=True, timeout=timeout, allow_redirects=False) as r:
+            if r.is_redirect:
+                url = urljoin(url, r.headers.get("Location", ""))
+                continue
+            r.raise_for_status()
+            with open(dest, "wb") as f:
+                for chunk in r.iter_content(chunk_size=1024 * 256):
+                    if chunk:
+                        f.write(chunk)
+            return
+    raise ValueError(f"too many redirects for {redact_url(url)}")
 
 def sse_format(event: Optional[str], data: str) -> str:
     # event: optional custom event name; data must be single-line chunks (split if needed)
