@@ -1,5 +1,10 @@
 # FlinkJobRunner
 
+> **Retired on 2026-12-15.** Nothing calls this service any more: Factory Manager stopped deploying
+> rules in FactoryManager5.0 #526, and rule packages are now uploaded and deployed in XANA PDT,
+> through the PDT's KMS deployer. The dev deployment was uninstalled (GitOpsRepo #20) and the nightly
+> build and deploy workflow was removed. The code is kept for reference.
+
 ## 🚀 Overview
 
 FlinkJobRunner is a containerized Flask-based job orchestration service that automates the deployment and management of Apache Flink streaming jobs with SHACL (Shapes Constraint Language) validation. It provides a RESTful API for running complex data processing workflows that combine semantic data validation, knowledge graph processing, and distributed stream processing.
