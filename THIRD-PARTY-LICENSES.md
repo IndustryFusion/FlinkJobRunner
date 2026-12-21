@@ -32,14 +32,14 @@ No third-party files are known in this repository.
 | [certifi](https://pypi.org/project/certifi/2026.11.20/) | 2026.11.20 | python | MPL-2.0 | [3a32ae6fd1](#text-3a32ae6fd1) |
 | [charset-normalizer](https://pypi.org/project/charset-normalizer/3.5.3/) | 3.5.3 | python | MIT | [0b17e64b3d](#text-0b17e64b3d) |
 | [click](https://pypi.org/project/click/8.1.3/) | 8.1.3 | python | BSD-3-Clause | [d11efda102](#text-d11efda102) |
-| [coverage](https://pypi.org/project/coverage/7.17.5/) | 7.17.5 | python | Apache-2.0 | [59d8f0ba87](#text-59d8f0ba87) [499e9435e2](#text-499e9435e2) |
+| [coverage](https://pypi.org/project/coverage/7.18.0/) | 7.18.0 | python | Apache-2.0 | [59d8f0ba87](#text-59d8f0ba87) [499e9435e2](#text-499e9435e2) |
 | [flake8](https://pypi.org/project/flake8/5.0.4/) | 5.0.4 | python | MIT | [02a3a22e55](#text-02a3a22e55) |
 | [flask](https://pypi.org/project/flask/3.1.3/) | 3.1.3 | python | BSD-3-Clause | [29b18ae97f](#text-29b18ae97f) |
 | [gitdb](https://pypi.org/project/gitdb/4.0.12/) | 4.0.12 | python | BSD License | [d0e2ed14aa](#text-d0e2ed14aa) |
 | [gitpython](https://pypi.org/project/gitpython/3.2.1/) | 3.2.1 | python | BSD-3-Clause | [6af42fa3a3](#text-6af42fa3a3) [492c0ebb64](#text-492c0ebb64) |
 | [gunicorn](https://pypi.org/project/gunicorn/22.0.0/) | 22.0.0 | python | MIT | [e6b97bb2f1](#text-e6b97bb2f1) |
 | [html5rdf](https://pypi.org/project/html5rdf/1.2.1/) | 1.2.1 | python | MIT | [423973651b](#text-423973651b) |
-| [idna](https://pypi.org/project/idna/3.20/) | 3.20 | python | BSD-3-Clause | [88b8a16841](#text-88b8a16841) |
+| [idna](https://pypi.org/project/idna/3.22/) | 3.22 | python | BSD-3-Clause | [88b8a16841](#text-88b8a16841) |
 | [importlib-metadata](https://pypi.org/project/importlib-metadata/8.7.1/) | 8.7.1 | python | Apache-2.0 | [53f14e3819](#text-53f14e3819) |
 | [iniconfig](https://pypi.org/project/iniconfig/1.1.1/) | 1.1.1 | python | MIT License | [fe2a981798](#text-fe2a981798) |
 | [iniconfig](https://pypi.org/project/iniconfig/2.3.1/) | 2.3.1 | python | MIT | [6185ea2dea](#text-6185ea2dea) |
@@ -59,19 +59,19 @@ No third-party files are known in this repository.
 | [packaging](https://pypi.org/project/packaging/26.4/) | 26.4 | python | Apache-2.0 OR BSD-2-Clause | [4456c8e282](#text-4456c8e282) [59d8f0ba87](#text-59d8f0ba87) [13c6a3608f](#text-13c6a3608f) |
 | [pathspec](https://pypi.org/project/pathspec/1.1.1/) | 1.1.1 | python | MPL-2.0 | [a7fae6cb34](#text-a7fae6cb34) |
 | [pip](https://pypi.org/project/pip/25.0.1/) | 25.0.1 | python | MIT | [a7ab501653](#text-a7ab501653) |
-| [platformdirs](https://pypi.org/project/platformdirs/4.14.8/) | 4.14.8 | python | MIT | [f5b7ac31c1](#text-f5b7ac31c1) |
+| [platformdirs](https://pypi.org/project/platformdirs/4.16.0/) | 4.16.0 | python | MIT | [f5b7ac31c1](#text-f5b7ac31c1) |
 | [platformdirs](https://pypi.org/project/platformdirs/4.4.0/) | 4.4.0 | python | MIT | [f5b7ac31c1](#text-f5b7ac31c1) |
 | [pluggy](https://pypi.org/project/pluggy/1.7.0/) | 1.7.0 | python | MIT | [85400eb183](#text-85400eb183) |
 | [prettytable](https://pypi.org/project/prettytable/3.19.0/) | 3.19.0 | python | BSD-3-Clause | [e3b0f28c61](#text-e3b0f28c61) |
 | [py](https://pypi.org/project/py/1.11.0/) | 1.11.0 | python | MIT license | [fe2a981798](#text-fe2a981798) |
 | [pycodestyle](https://pypi.org/project/pycodestyle/2.9.1/) | 2.9.1 | python | Expat license | [ed9ca6754a](#text-ed9ca6754a) |
 | [pyflakes](https://pypi.org/project/pyflakes/2.5.0/) | 2.5.0 | python | MIT | [d79a6911f8](#text-d79a6911f8) |
-| [pyoxigraph](https://pypi.org/project/pyoxigraph/0.4.11/) | 0.4.11 | python | MIT OR Apache-2.0 | none in the package |
-| [pyparsing](https://pypi.org/project/pyparsing/3.3.3/) | 3.3.3 | python | MIT | [998da8116f](#text-998da8116f) |
+| [pyoxigraph](https://pypi.org/project/pyoxigraph/0.4.11/) | 0.4.11 | python | MIT OR Apache-2.0 | none in the package; general text: [MIT](https://spdx.org/licenses/MIT.html), [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html) |
+| [pyparsing](https://pypi.org/project/pyparsing/3.3.4/) | 3.3.4 | python | MIT | [998da8116f](#text-998da8116f) |
 | [pyshacl](https://pypi.org/project/pyshacl/0.28.1/) | 0.28.1 | python | Apache-2.0 | [0ffddef9e4](#text-0ffddef9e4) |
 | [pytest](https://pypi.org/project/pytest/7.1.3/) | 7.1.3 | python | MIT | [25480d7a33](#text-25480d7a33) |
 | [pytest-cov](https://pypi.org/project/pytest-cov/4.0.0/) | 4.0.0 | python | MIT | [e6690babf4](#text-e6690babf4) |
-| [pyyaml](https://pypi.org/project/pyyaml/6.0.4/) | 6.0.4 | python | MIT | [de97abf30b](#text-de97abf30b) |
+| [pyyaml](https://pypi.org/project/pyyaml/6.0.5/) | 6.0.5 | python | MIT | [de97abf30b](#text-de97abf30b) |
 | [rdflib](https://pypi.org/project/rdflib/7.1.1/) | 7.1.1 | python | BSD-3-Clause | [d52458976e](#text-d52458976e) |
 | [requests](https://pypi.org/project/requests/2.34.2/) | 2.34.2 | python | Apache-2.0 | [09ae9bf188](#text-09ae9bf188) [4dded41b56](#text-4dded41b56) |
 | [ruamel-yaml](https://pypi.org/project/ruamel-yaml/0.17.21/) | 0.17.21 | python | MIT license | [de636c045c](#text-de636c045c) |
@@ -80,8 +80,8 @@ No third-party files are known in this repository.
 | [stevedore](https://pypi.org/project/stevedore/5.10.0/) | 5.10.0 | python | Apache-2.0 | [12ba73f6f3](#text-12ba73f6f3) [0ffddef9e4](#text-0ffddef9e4) |
 | [tomli](https://pypi.org/project/tomli/2.4.0/) | 2.4.0 | python | MIT | [dac5dd6340](#text-dac5dd6340) |
 | [tomli](https://pypi.org/project/tomli/2.5.0/) | 2.5.0 | python | MIT | [dac5dd6340](#text-dac5dd6340) |
-| [urllib3](https://pypi.org/project/urllib3/2.8.0/) | 2.8.0 | python | MIT | [34c85b6486](#text-34c85b6486) |
-| [wcwidth](https://pypi.org/project/wcwidth/0.9.5/) | 0.9.5 | python | MIT | [e14311144f](#text-e14311144f) |
+| [urllib3](https://pypi.org/project/urllib3/2.8.1/) | 2.8.1 | python | MIT | [34c85b6486](#text-34c85b6486) |
+| [wcwidth](https://pypi.org/project/wcwidth/0.9.6/) | 0.9.6 | python | MIT | [e14311144f](#text-e14311144f) |
 | [werkzeug](https://pypi.org/project/werkzeug/3.1.9/) | 3.1.9 | python | BSD-3-Clause | [9575197ff6](#text-9575197ff6) [5397db9be5](#text-5397db9be5) |
 | [wheel](https://pypi.org/project/wheel/0.46.3/) | 0.46.3 | python | MIT | [90f3159967](#text-90f3159967) |
 | [zipp](https://pypi.org/project/zipp/3.23.0/) | 3.23.0 | python | MIT | [4b7a3c4bff](#text-4b7a3c4bff) |
@@ -1104,7 +1104,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ### Text 499e9435e2
 
-Of coverage 7.17.5
+Of coverage 7.18.0
 
 ~~~text
 Copyright 2001 Gareth Rees.  All rights reserved.
@@ -1125,7 +1125,7 @@ limitations under the License.
 
 ### Text 59d8f0ba87
 
-Of coverage 7.17.5, packaging 26.3, packaging 26.4
+Of coverage 7.18.0, packaging 26.3, packaging 26.4
 
 ~~~text
                                  Apache License
@@ -1583,7 +1583,7 @@ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ### Text 88b8a16841
 
-Of idna 3.20
+Of idna 3.22
 
 ~~~text
 BSD 3-Clause License
@@ -2459,7 +2459,7 @@ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ### Text f5b7ac31c1
 
-Of platformdirs 4.14.8, platformdirs 4.4.0
+Of platformdirs 4.16.0, platformdirs 4.4.0
 
 ~~~text
 MIT License
@@ -2612,7 +2612,7 @@ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ### Text 998da8116f
 
-Of pyparsing 3.3.3
+Of pyparsing 3.3.4
 
 ~~~text
 Copyright (c) 2003-2025  Paul McGuire
@@ -2903,7 +2903,7 @@ THE SOFTWARE.
 
 ### Text de97abf30b
 
-Of pyyaml 6.0.4
+Of pyyaml 6.0.5
 
 ~~~text
 Copyright (c) 2017-2021 Ingy döt Net
@@ -3612,7 +3612,7 @@ SOFTWARE.
 
 ### Text 34c85b6486
 
-Of urllib3 2.8.0
+Of urllib3 2.8.1
 
 ~~~text
 MIT License
@@ -3640,7 +3640,7 @@ SOFTWARE.
 
 ### Text e14311144f
 
-Of wcwidth 0.9.5
+Of wcwidth 0.9.6
 
 ~~~text
 The MIT License (MIT)
