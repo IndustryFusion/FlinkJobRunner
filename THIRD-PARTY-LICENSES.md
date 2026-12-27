@@ -32,7 +32,7 @@ No third-party files are known in this repository.
 | [certifi](https://pypi.org/project/certifi/2026.11.20/) | 2026.11.20 | python | MPL-2.0 | [3a32ae6fd1](#text-3a32ae6fd1) |
 | [charset-normalizer](https://pypi.org/project/charset-normalizer/3.5.3/) | 3.5.3 | python | MIT | [0b17e64b3d](#text-0b17e64b3d) |
 | [click](https://pypi.org/project/click/8.1.3/) | 8.1.3 | python | BSD-3-Clause | [d11efda102](#text-d11efda102) |
-| [coverage](https://pypi.org/project/coverage/7.18.0/) | 7.18.0 | python | Apache-2.0 | [59d8f0ba87](#text-59d8f0ba87) [499e9435e2](#text-499e9435e2) |
+| [coverage](https://pypi.org/project/coverage/7.18.1/) | 7.18.1 | python | Apache-2.0 | [59d8f0ba87](#text-59d8f0ba87) [499e9435e2](#text-499e9435e2) |
 | [flake8](https://pypi.org/project/flake8/5.0.4/) | 5.0.4 | python | MIT | [02a3a22e55](#text-02a3a22e55) |
 | [flask](https://pypi.org/project/flask/3.1.3/) | 3.1.3 | python | BSD-3-Clause | [29b18ae97f](#text-29b18ae97f) |
 | [gitdb](https://pypi.org/project/gitdb/4.0.12/) | 4.0.12 | python | BSD License | [d0e2ed14aa](#text-d0e2ed14aa) |
@@ -1104,7 +1104,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ### Text 499e9435e2
 
-Of coverage 7.18.0
+Of coverage 7.18.1
 
 ~~~text
 Copyright 2001 Gareth Rees.  All rights reserved.
@@ -1125,7 +1125,7 @@ limitations under the License.
 
 ### Text 59d8f0ba87
 
-Of coverage 7.18.0, packaging 26.3, packaging 26.4
+Of coverage 7.18.1, packaging 26.3, packaging 26.4
 
 ~~~text
                                  Apache License
