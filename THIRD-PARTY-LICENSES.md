@@ -23,7 +23,7 @@ No third-party files are known in this repository.
 | Package | Version | Type | License | Texts |
 |---|---|---|---|---|
 | [apipkg](https://pypi.org/project/apipkg/2.0.0/) | 2.0.0 | python | MIT | [fe2a981798](#text-fe2a981798) |
-| [attrs](https://pypi.org/project/attrs/26.1.0/) | 26.1.0 | python | MIT | [6ebe430aa7](#text-6ebe430aa7) |
+| [attrs](https://pypi.org/project/attrs/26.2.0/) | 26.2.0 | python | MIT | [6ebe430aa7](#text-6ebe430aa7) |
 | [autocommand](https://pypi.org/project/autocommand/2.2.2/) | 2.2.2 | python | LGPLv3 | [690578875b](#text-690578875b) |
 | [backports-tarfile](https://pypi.org/project/backports-tarfile/1.2.0/) | 1.2.0 | python | MIT | [fe2a981798](#text-fe2a981798) |
 | [bandit](https://pypi.org/project/bandit/1.7.4/) | 1.7.4 | python | Apache-2.0 license | [09ae9bf188](#text-09ae9bf188) |
@@ -81,7 +81,7 @@ No third-party files are known in this repository.
 | [tomli](https://pypi.org/project/tomli/2.4.0/) | 2.4.0 | python | MIT | [dac5dd6340](#text-dac5dd6340) |
 | [tomli](https://pypi.org/project/tomli/2.5.0/) | 2.5.0 | python | MIT | [dac5dd6340](#text-dac5dd6340) |
 | [urllib3](https://pypi.org/project/urllib3/2.8.1/) | 2.8.1 | python | MIT | [34c85b6486](#text-34c85b6486) |
-| [wcwidth](https://pypi.org/project/wcwidth/0.9.6/) | 0.9.6 | python | MIT | [e14311144f](#text-e14311144f) |
+| [wcwidth](https://pypi.org/project/wcwidth/0.9.7/) | 0.9.7 | python | MIT | [e14311144f](#text-e14311144f) |
 | [werkzeug](https://pypi.org/project/werkzeug/3.1.9/) | 3.1.9 | python | BSD-3-Clause | [9575197ff6](#text-9575197ff6) [5397db9be5](#text-5397db9be5) |
 | [wheel](https://pypi.org/project/wheel/0.46.3/) | 0.46.3 | python | MIT | [90f3159967](#text-90f3159967) |
 | [zipp](https://pypi.org/project/zipp/3.23.0/) | 3.23.0 | python | MIT | [4b7a3c4bff](#text-4b7a3c4bff) |
@@ -114,7 +114,7 @@ Of apipkg 2.0.0, backports-tarfile 1.2.0, iniconfig 1.1.1, jaraco-text 4.0.0, py
 
 ### Text 6ebe430aa7
 
-Of attrs 26.1.0
+Of attrs 26.2.0
 
 ~~~text
 The MIT License (MIT)
@@ -3640,7 +3640,7 @@ SOFTWARE.
 
 ### Text e14311144f
 
-Of wcwidth 0.9.6
+Of wcwidth 0.9.7
 
 ~~~text
 The MIT License (MIT)
